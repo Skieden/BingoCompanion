@@ -1,24 +1,24 @@
-{
+[{
+  "Author": "Local personal plugin",
+  "Name": "Bingo Companion",
+  "InternalName": "BingoCompanion",
+  "AssemblyVersion": "1.0.0.0",
+  "Description": "Your private 90-ball bingo tickets. Request 1-5 tickets, wait for host purchase confirmation, sync and mark automatically, then manually claim Bingo.",
+  "Punchline": "Your tickets, your Bingo call.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/Skieden/BingoCompanion",
   "Tags": [
     "bingo",
     "cards",
     "companion"
   ],
-  "Punchline": "Your tickets, your Bingo call.",
-  "LastUpdate": 1796172735,
-  "ApplicableVersion": "any",
-  "Name": "Bingo Companion",
-  "LoadRequiredState": 0,
-  "DownloadLinkInstall": "https://raw.githubusercontent.com/Skieden/BingoCompanion/main/latest.zip",
-  "AssemblyVersion": "1.0.0.0",
-  "Author": "Local personal plugin",
-  "CanUnloadAsync": false,
-  "LoadSync": false,
-  "LoadPriority": 0,
   "DalamudApiLevel": 15,
-  "RepoUrl": "https://github.com/Skieden/BingoCompanion",
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "DownloadLinkInstall": "https://raw.githubusercontent.com/Skieden/BingoCompanion/main/latest.zip",
   "DownloadLinkUpdate": "https://raw.githubusercontent.com/Skieden/BingoCompanion/main/latest.zip",
   "IsHide": false,
-  "InternalName": "BingoCompanion",
-  "Description": "Your private 90-ball bingo tickets. Request 1-5 tickets, wait for host purchase confirmation, sync and mark automatically, then manually claim Bingo."
-}
+  "LastUpdate": 1796173047
+}]
